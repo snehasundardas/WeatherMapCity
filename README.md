@@ -4,6 +4,7 @@ This repository hosts a complete weather search experience that complies with th
 
 - **Backend**: Spring Boot 3.5.7 (Java 17) REST API that proxies [OpenWeather Current Weather](https://openweathermap.org/current), adds caching, validation, and friendly error payloads.
 - **Frontend**: Vite + React + TypeScript single page app that lets users search for any city and renders rich, card-based weather insights.
+- **New Features**: Subtitles for visually impaired users and voice command input for hands-free weather search.
 
 ### Project layout
 
